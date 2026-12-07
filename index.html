@@ -186,6 +186,24 @@ header{padding-top:28px}
 }
 #works{text-shadow:0 0 6px #fff,0 0 12px #fff,0 0 22px #fff}
 @media (min-width:761px){nav .work.mw img{width:6vw;height:4.2vw}}
+
+/* SMAL MENYRAD (projektsidor): endast text, inga bilder */
+nav .work img{display:none}
+@media (min-width:761px){
+ nav{display:grid;grid-template-columns:10.4vw repeat(5,17.2vw) 1fr;justify-content:start;align-items:baseline;padding:11px 15px 11px 1vw;gap:0}
+ nav .lbl{position:static;margin:0 0 0 -.15em}
+ nav .work{position:static;display:block;padding:0;gap:0}
+ nav .work span{position:static;margin:0 0 0 -.15em;padding:0 .15em;display:inline-block}
+ nav .work.mw{justify-self:end}
+ nav .work.mw span{margin:0 -.15em 0 0;left:auto;top:auto}
+}
+@media (max-width:760px){
+ nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;padding:9px 15px 9px;row-gap:4px}
+ nav .lbl{margin:0;padding:0 .15em;width:auto;grid-column:auto}
+ nav .work,nav .work:nth-child(2n){padding:0;display:block;width:auto}
+ nav .work span{margin:0;padding:0 .15em;display:inline-block;position:static}
+ nav .work.mw span{margin:0}
+}
 </style></head><body>
 <div id="rain" aria-hidden="true" hidden></div>
 <header>
